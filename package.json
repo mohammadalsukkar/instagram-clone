@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s01kgac",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0cv/s0pi4fcvau/head",
+  "name": "oldagram",
+  "description": "A classic-art take on Instagram. Like posts from famous painters.",
   "scripts": {
     "start": "vite",
     "dev": "vite",

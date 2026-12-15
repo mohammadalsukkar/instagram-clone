@@ -1,19 +1,28 @@
-# Getting Started
-Install the dependencies and run the project
+# Oldagram
+
+A classic-art take on Instagram. Scroll through posts from famous painters, and like the ones you enjoy.
+
+## Features
+
+- Posts are rendered with JavaScript from a data array (Vincent van Gogh, Gustave Courbet, Joseph Ducreux).
+- Click the like button to increase the number of likes. The heart turns red.
+- Click it again to remove your like. The count goes back down and the heart returns to its original color.
+- The heart plays a small animation when you like a post.
+
+## Built with
+
+- HTML
+- CSS
+- JavaScript
+- [Vite](https://vitejs.dev/)
+
+## Getting Started
+
+Install the dependencies and run the project:
+
 ```
 npm install
-npm start
+npm run dev
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
-
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
-
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
-Happy Coding!
+Then open the local address shown in the terminal.
